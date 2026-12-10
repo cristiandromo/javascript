@@ -1,0 +1,232 @@
+<mxfile host="65bd71144e">
+    <diagram id="iot-motion-architecture" name="Arquitectura IoT">
+        <mxGraphModel dx="2245" dy="1548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="780" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="lG7qHJloU4QiJVFA_8We-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="638" width="1706" x="14" y="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#172033;" value="ARQUITECTURA DEL SISTEMA IoT - DETECCIÓN DE MOVIMIENTO" vertex="1">
+                    <mxGeometry height="42" width="1440" x="140" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-label" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontStyle=1;fontColor=#64748b;spacingLeft=2;" value="FLUJO DE EVENTOS" vertex="1">
+                    <mxGeometry height="22" width="180" x="35" y="137" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="35" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f0fdfa;strokeColor=#99f6e4;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="275" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#bfdbfe;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="515" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="755" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#fed7aa;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="995" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#bfdbfe;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="1235" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="user-card" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#ddd6fe;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="355" width="190" x="1475" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-pir-arduino" edge="1" parent="1" source="pir-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#334155;labelBackgroundColor=#ffffff;" target="arduino-card" value="Digital">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-arduino-wifi" edge="1" parent="1" source="arduino-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#1d4ed8;labelBackgroundColor=#ffffff;" target="wifi-card" value="Wi-Fi">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-wifi-server" edge="1" parent="1" source="wifi-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563eb;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#1d4ed8;labelBackgroundColor=#ffffff;" target="server-card" value="Evento">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-server-n8n" edge="1" parent="1" source="server-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#334155;labelBackgroundColor=#ffffff;" target="n8n-card" value="Evento">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-n8n-telegram" edge="1" parent="1" source="n8n-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#334155;labelBackgroundColor=#ffffff;" target="telegram-card" value="Acción">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-telegram-user" edge="1" parent="1" source="telegram-card" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=10;fontColor=#334155;labelBackgroundColor=#ffffff;" target="user-card" value="Aviso">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="pir-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Sensor PIR&#xa;HC-SR501" vertex="1">
+                    <mxGeometry height="48" width="164" x="48" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-board" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#22a06b;strokeColor=#147d52;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="61" width="106" x="77" y="302" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-dome" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#dbeafe;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="56" width="62" x="99" y="277" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-motion-mark" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#22a06b;" value="•••" vertex="1">
+                    <mxGeometry height="22" width="40" x="110" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-pin1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#facc15;strokeColor=#ca8a04;" value="" vertex="1">
+                    <mxGeometry height="17" width="8" x="96" y="363" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-pin2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#facc15;strokeColor=#ca8a04;" value="" vertex="1">
+                    <mxGeometry height="17" width="8" x="126" y="363" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-pin3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#facc15;strokeColor=#ca8a04;" value="" vertex="1">
+                    <mxGeometry height="17" width="8" x="156" y="363" as="geometry"/>
+                </mxCell>
+                <mxCell id="pir-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Detecta movimiento&#xa;Salida digital al Arduino" vertex="1">
+                    <mxGeometry height="52" width="160" x="50" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Arduino&#xa;MKR WiFi 1010" vertex="1">
+                    <mxGeometry height="48" width="164" x="288" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-board" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#168b78;strokeColor=#0f766e;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="72" width="105" x="318" y="296" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-chip" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=#0f172a;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="38" width="47" x="348" y="313" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-chip-label" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontStyle=1;fontColor=#ffffff;" value="MCU" vertex="1">
+                    <mxGeometry height="25" width="43" x="350" y="318" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-usb" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#cbd5e1;strokeColor=#64748b;" value="" vertex="1">
+                    <mxGeometry height="25" width="10" x="407" y="319" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-pins-left" parent="1" style="shape=line;html=1;strokeColor=#facc15;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="58" width="1" x="309" y="303" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-pins-right" parent="1" style="shape=line;html=1;strokeColor=#facc15;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="58" width="1" x="431" y="303" as="geometry"/>
+                </mxCell>
+                <mxCell id="arduino-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Recibe y procesa&#xa;la señal del sensor&#xa;WiFiNINA para Wi-Fi" vertex="1">
+                    <mxGeometry height="70" width="160" x="290" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Red inalámbrica" vertex="1">
+                    <mxGeometry height="48" width="164" x="528" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-outer-left" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;flipV=1;" value="" vertex="1">
+                    <mxGeometry height="29" width="24" x="558" y="294" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-outer-right" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;" value="" vertex="1">
+                    <mxGeometry height="29" width="24" x="648" y="294" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-mid-left" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;flipV=1;" value="" vertex="1">
+                    <mxGeometry height="23" width="18" x="577" y="307" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-mid-right" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;" value="" vertex="1">
+                    <mxGeometry height="23" width="18" x="635" y="307" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-inner-left" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;flipV=1;" value="" vertex="1">
+                    <mxGeometry height="16" width="12" x="596" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-inner-right" parent="1" style="shape=line;html=1;strokeColor=#3b82f6;strokeWidth=4;rounded=1;" value="" vertex="1">
+                    <mxGeometry height="16" width="12" x="622" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-dot" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2563eb;strokeColor=#2563eb;" value="" vertex="1">
+                    <mxGeometry height="10" width="10" x="610" y="339" as="geometry"/>
+                </mxCell>
+                <mxCell id="wifi-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Wi-Fi&#xa;Transmite eventos&#xa;de detección" vertex="1">
+                    <mxGeometry height="62" width="160" x="530" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Servidor local" vertex="1">
+                    <mxGeometry height="48" width="164" x="768" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-monitor" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=#1e293b;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="65" width="94" x="803" y="286" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-screen" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#93c5fd;" value="" vertex="1">
+                    <mxGeometry height="49" width="78" x="811" y="294" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-screen-lines" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;fontColor=#1e3a8a;" value="LOCAL&#xa;SERVER" vertex="1">
+                    <mxGeometry height="37" width="68" x="816" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-stand" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#64748b;strokeColor=#475569;" value="" vertex="1">
+                    <mxGeometry height="15" width="16" x="842" y="351" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-base" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#64748b;strokeColor=#475569;" value="" vertex="1">
+                    <mxGeometry height="6" width="42" x="829" y="364" as="geometry"/>
+                </mxCell>
+                <mxCell id="server-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Recibe eventos&#xa;enviados por Arduino" vertex="1">
+                    <mxGeometry height="52" width="160" x="770" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#c2410c;" value="n8n" vertex="1">
+                    <mxGeometry height="48" width="164" x="1008" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-link-left" parent="1" style="shape=line;html=1;strokeColor=#f97316;strokeWidth=5;rounded=1;" value="" vertex="1">
+                    <mxGeometry height="1" width="30" x="1052" y="317" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-link-right" parent="1" style="shape=line;html=1;strokeColor=#f97316;strokeWidth=5;rounded=1;" value="" vertex="1">
+                    <mxGeometry height="1" width="30" x="1098" y="317" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-node-left" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f97316;strokeColor=#ea580c;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="1037" y="302" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-node-center" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f97316;strokeColor=#ea580c;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="1075" y="302" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-node-right" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f97316;strokeColor=#ea580c;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="1113" y="302" as="geometry"/>
+                </mxCell>
+                <mxCell id="n8n-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Procesa el evento&#xa;y activa la&#xa;automatización" vertex="1">
+                    <mxGeometry height="62" width="160" x="1010" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Bot de Telegram" vertex="1">
+                    <mxGeometry height="48" width="164" x="1248" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-disc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#229ed9;strokeColor=#168ac0;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="80" width="80" x="1290" y="286" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-plane" parent="1" style="triangle;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;strokeWidth=1;rotation=45;" value="" vertex="1">
+                    <mxGeometry height="36" width="43" x="1310" y="307" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-fold" parent="1" style="shape=line;html=1;strokeColor=#229ed9;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="11" width="23" x="1324" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="telegram-description" parent="1" style="text;html=1;align=center;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#475569;" value="Recibe la acción&#xa;de n8n y envía&#xa;la notificación" vertex="1">
+                    <mxGeometry height="62" width="160" x="1250" y="405" as="geometry"/>
+                </mxCell>
+                <mxCell id="user-heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#172033;" value="Usuario final" vertex="1">
+                    <mxGeometry height="48" width="164" x="1488" y="193" as="geometry"/>
+                </mxCell>
+                <mxCell id="phone-body" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=#1e293b;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="104" width="60" x="1540" y="265" as="geometry"/>
+                </mxCell>
+                <mxCell id="phone-screen" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;" value="" vertex="1">
+                    <mxGeometry height="78" width="48" x="1546" y="277" as="geometry"/>
+                </mxCell>
+                <mxCell id="phone-speaker" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#94a3b8;strokeColor=#94a3b8;" value="" vertex="1">
+                    <mxGeometry height="3" width="18" x="1561" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="phone-home" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#94a3b8;strokeColor=#94a3b8;" value="" vertex="1">
+                    <mxGeometry height="5" width="10" x="1565" y="359" as="geometry"/>
+                </mxCell>
+                <mxCell id="notification" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#7dd3fc;fontSize=9;fontColor=#0c4a6e;align=center;verticalAlign=middle;spacing=3;" value="Telegram&#xa;Movimiento detectado&#xa;en el espacio" vertex="1">
+                    <mxGeometry height="70" width="166" x="1487" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend-physical-line" parent="1" style="shape=line;html=1;strokeColor=#475569;strokeWidth=2;endArrow=block;endFill=1;" value="" vertex="1">
+                    <mxGeometry height="1" width="55" x="140" y="621" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend-physical-text" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#475569;" value="Conexión física / señal digital" vertex="1">
+                    <mxGeometry height="26" width="220" x="205" y="608" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend-wireless-line" parent="1" style="shape=line;html=1;strokeColor=#2563eb;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;" value="" vertex="1">
+                    <mxGeometry height="1" width="55" x="450" y="621" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend-wireless-text" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#475569;" value="Comunicación inalámbrica Wi-Fi" vertex="1">
+                    <mxGeometry height="26" width="260" x="515" y="608" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
